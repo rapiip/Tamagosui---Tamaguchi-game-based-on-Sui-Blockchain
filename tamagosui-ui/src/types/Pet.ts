@@ -30,7 +30,7 @@ export type PetAccessoryStruct = {
 
 export type SuiWrappedDynamicField<T> = {
   id: { id: string };
-  name: any;
+  name: unknown;
   value: {
     fields: T;
   };
